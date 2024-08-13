@@ -82,3 +82,12 @@ entry: {
 },
 ```
 
+---
+
+`eslint` `pritter` 等规范配置可以自主选择更新，或继续使用，影响不大。 `.eslintrc` 文件后缀调整如下：
+
+```diff
+- "react/jsx-filename-extension": [1, { "extensions": [".js"] }],
++ "react/jsx-filename-extension": [1, { "extensions": [".js", ".jsx", ".ts", ".tsx"] }],
+```
+
