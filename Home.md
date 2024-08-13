@@ -32,6 +32,7 @@ pnpm add typescript @types/react @types/react-dom @types/react-router-dom -D
 
 ```json
 {
+  "exclude": ["dist"],
   "compilerOptions": {
     "target": "ESNext",
     "jsx": "react",
