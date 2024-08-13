@@ -44,6 +44,8 @@ pnpm add typescript @types/react @types/react-dom @types/react-router-dom -D
     "skipLibCheck": true,
     "moduleResolution": "Node",
     "resolveJsonModule": true,
+    "allowJs": true,
+    "noEmit": true,
     "paths": {
       "~/*": ["./src/*"]
     }
