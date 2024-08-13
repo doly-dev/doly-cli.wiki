@@ -18,7 +18,7 @@ Welcome to the doly-cli wiki!
 
 ### 如何使用 typescript
 
-需要将 `doly-cli` 升级至 `v1.2.0+`。
+需要将 `doly-cli` 升级至 `v1.2.1+`。
 
 #### 安装依赖
 
